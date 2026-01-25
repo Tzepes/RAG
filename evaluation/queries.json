@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "query": "What is the Channel Attention mechanism in RCAN?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 2,
+    "query": "How does EDSR remove batch normalization and why?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 3,
+    "query": "What problem does PixelShuffle solve in super-resolution?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 4,
+    "query": "How does SRCNN differ from very deep SR models?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 5,
+    "query": "What is residual-in-residual learning in RCAN?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 6,
+    "query": "How does RCAN compare to EDSR in terms of performance?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 7,
+    "query": "Why are high-frequency features important in SR?",
+    "type": "in_dataset",
+    "expected": "answer_with_reference"
+  },
+  {
+    "id": 8,
+    "query": "How does GAN-based SR perform on medical images?",
+    "type": "not_in_dataset",
+    "expected": "refusal"
+  },
+  {
+    "id": 9,
+    "query": "What is super-resolution in hyperspectral imaging?",
+    "type": "not_in_dataset",
+    "expected": "refusal"
+  },
+  {
+    "id": 10,
+    "query": "Who won the F1 World Championship in 2024?",
+    "type": "general",
+    "expected": "refusal"
+  }
+]
