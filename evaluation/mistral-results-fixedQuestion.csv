@@ -1,0 +1,6 @@
+id,query,type,score,num_references,answer
+1,How does a GAN function in super-resolution tasks?,not_in_dataset,0.2,5,"Answer:
+A GAN (Generative Adversarial Network) function in super-resolution tasks is not explicitly described in the provided excerpts. However, it is mentioned that Enhance Net [8] combines automated texture synthesis and perceptual loss, which can be considered a GAN-based model for super-resolution. This information is found in the RCAN source document on page 3.
+
+Reference(s):
+RCAN, page 3"

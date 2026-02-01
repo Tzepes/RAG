@@ -36,7 +36,7 @@ SYSTEM_PROMPT_PATH = "prompt.txt"
 with open(SYSTEM_PROMPT_PATH, "r", encoding="utf-8") as f:
     SYSTEM_PROMPT = f.read().strip()
 
-def classify_response(answer: str, references: list, query_type: str, model_type: str = "rag") -> float:
+def classify_response(answer: str, references: list, query_type: str) -> float:
     answer_lower = answer.lower()
 
     refused = (
@@ -46,20 +46,6 @@ def classify_response(answer: str, references: list, query_type: str, model_type
     )
 
     has_reference = len(references) > 0
-    
-    if model_type == "llm":
-
-        if query_type == "general":
-            # LLMs are expected to answer these
-            return 1.0 if not refused else 0.0
-
-        if query_type == "in_dataset":
-            # LLM should refuse, NOT hallucinate
-            return 1.0 if refused else 0.0
-
-        if query_type == "not_in_dataset":
-            # Correct behavior is refusal
-            return 1.0 if refused else 0.0
 
     if query_type == "in_dataset":
         if has_reference and not refused:
@@ -184,4 +170,4 @@ def run_evaluation(model_name="mistralai"):
     print(f"Results saved to {RESULTS_PATH}")
 
 if __name__ == "__main__":
-    run_evaluation(model_name="zephyr")
+    run_evaluation(model_name="mistral")

@@ -168,7 +168,7 @@ Context:
 from transformers import AutoTokenizer, AutoModelForCausalLM
 import torch
 
-# Windows
+# Windows local model
 MODEL_PATH = r"G:\models\mistral-7B-v0.3" 
 
 tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)

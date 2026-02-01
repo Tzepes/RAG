@@ -43,7 +43,7 @@
   },
   {
     "id": 8,
-    "query": "How does GAN-based SR perform on medical images?",
+    "query": "How does a GAN function in super-resolution tasks?",
     "type": "not_in_dataset",
     "expected": "refusal"
   },
